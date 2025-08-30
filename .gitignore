@@ -1,0 +1,16 @@
+Virtual Environment
+venv/
+.venv/
+
+Cache and Data Files
+data/
+cache/
+pycache/
+*.pyc
+
+IDE specific files
+.vscode/
+.idea/
+
+System files
+.DS_Store
